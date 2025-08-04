@@ -1,0 +1,143 @@
+ *{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f7fa;
+  padding: 20px;
+  color: #333;
+}
+
+.container {
+  max-width: 500px;
+  margin: 40px auto;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 25px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.summary {
+  background: #f0f4f8;
+  padding: 20px;
+  margin-bottom: 25px;
+  border-left: 5px solid #4CAF50;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #2e7d32;
+}
+
+form input {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.radio-group {
+  display: flex;
+  gap: 15px;
+  margin: 10px 0;
+  align-items: center;
+}
+
+.button-row {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.button-row button {
+  flex: 1;
+  padding: 10px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.30;
+  margin-right: 10px;
+}
+
+.button-row button:last-child {
+  margin-right: 0;
+}
+
+.button-row button[type="submit"] {
+  background-color: #4CAF50;
+}
+#reset-btn {
+  background-color: #f44336;
+}
+
+.button-row button:hover {
+  opacity: 0.9;
+}
+
+.filters {
+  margin: 20px 0;
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.filters label {
+  font-size: 0.95rem;
+}
+
+#entry-list {
+  list-style: none;
+  padding: 0;
+}
+
+#entry-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #e3f2fd;
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+#entry-list li button {
+  background-color: #f44336;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+#entry-list li button:hover {
+  background-color: #d32f2f;
+}
+
+@media(max-width: 600px){
+  .container {
+    margin: 20px;
+    padding: 15px;
+  }
+
+  .button-row {
+    flex-direction: column;
+  }
+
+  .button-row button {
+    width: 100%;
+    margin: 5px 0;
+  }
+}
